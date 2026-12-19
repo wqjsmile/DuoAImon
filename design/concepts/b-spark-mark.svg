@@ -1,0 +1,35 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024"
+  xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="stroke" gradientUnits="userSpaceOnUse"
+        x1="250" y1="210" x2="800" y2="850">
+      <stop offset="0" stop-color="#35ecf2"/>
+      <stop offset="0.55" stop-color="#12ccd8"/>
+      <stop offset="1" stop-color="#056b7b"/>
+    </linearGradient>
+    <radialGradient id="backdrop" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#101b20"/>
+      <stop offset="0.55" stop-color="#0b1418"/>
+      <stop offset="1" stop-color="#070d10"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#35ecf2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#35ecf2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="tightGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+
+  <circle cx="512.0" cy="512.0" r="214" fill="url(#cyanGlow)" opacity="0.5"/>
+  <path d="M 811.59 527.70 A 300 300 0 1 1 496.30 212.41" fill="none" stroke="#12ccd8" stroke-width="30" stroke-linecap="round"
+      opacity="0.85"/>
+  <polygon points="512.0,298.0 543.1,480.9 726.0,512.0 543.1,543.1 512.0,726.0 480.9,543.1 298.0,512.0 480.9,480.9" fill="url(#stroke)"/>
+  <circle cx="512.0" cy="512.0" r="30" fill="#faf9f6" opacity="0.92"/>
+
+</svg>
