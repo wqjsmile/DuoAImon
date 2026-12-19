@@ -12,6 +12,7 @@
 | 系统 | Android 8.0+（minSdk 26）· targetSdk 35（Android 15） |
 | 签名 | v2 + v3，RSA 4096，自签名；发布密钥不随仓库提供（本地 `keystore/` 已忽略） |
 | 依赖 | 无 AndroidX、无第三方库；纯 framework + 手写 aapt2/d8 构建 |
+| 许可证 | 代码 MIT；站点内容与品牌素材除外 |
 
 ## 安装
 
@@ -245,3 +246,10 @@ aihot-android/
 - **字体缩放固定 100%**：用双指缩放代替。
 - **深色状态栏**：1.5.5 起跟随 app 内部主题；1.5.6 起开屏后的窗口颜色也按保存的内部主题，Redmi 的系统 splash 仍由 OEM 决定。
 - **debug 包开启 WebView 调试端口**：仅 `--debug` 构建，release 不开启。
+
+
+## 许可证
+
+本仓库的**代码**采用 [MIT License](LICENSE)。
+
+aihot.news 的站点内容、文章和数据，AIHOT 名称及相关商标，以及 DuoAImon 的品牌/logo 素材，**不在**该许可范围内；其权利归各自权利人。本项目与 aihot.news 无隶属关系，发布或再分发相关素材前请确认你有相应授权。
