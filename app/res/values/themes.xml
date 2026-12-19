@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Theme.AIHot.Base carries the colours and the splash; Theme.AIHot adds the system bars.
+      values-night/ overrides both. The android:windowSplashScreen* attributes are only read on
+      Android 12+ and ignored on the older releases this app supports.
+    -->
+    <style name="Theme.AIHot.Base" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowSplashScreenBackground">@color/page_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/splash_icon_bg</item>
+        <item name="android:windowSplashScreenAnimationDuration">250</item>
+    </style>
+
+    <style name="Theme.AIHot" parent="Theme.AIHot.Base">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@color/page_bg</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Starting theme: always a white splash, even when the system is in dark mode.
+         MainActivity switches to Theme.AIHot right before super.onCreate(). -->
+    <style name="Theme.AIHot.Splash" parent="Theme.AIHot">
+        <item name="android:windowBackground">@drawable/splash_bg_fixed</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_page_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/splash_icon_bg_fixed</item>
+        <item name="android:statusBarColor">@color/splash_page_bg</item>
+        <item name="android:navigationBarColor">@color/splash_page_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Splash matching a dark internal app theme. Chosen in MainActivity before super. -->
+    <style name="Theme.AIHot.Splash.Dark" parent="Theme.AIHot">
+        <item name="android:windowBackground">@drawable/splash_bg_dark</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_page_bg_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/splash_icon_bg_dark</item>
+        <item name="android:statusBarColor">@color/splash_page_bg_dark</item>
+        <item name="android:navigationBarColor">@color/splash_page_bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

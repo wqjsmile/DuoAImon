@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One full-bleed WebView. The web page draws both the phone shell (<=960 CSS px) and the desktop
+  shell (>=961 px); this layout never caps its width, so tablets and split-screen windows get the
+  layout their width asks for. The root's padding is the system-bar inset applied in MainActivity.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg">
+
+    <news.aihot.app.PullToRefreshLayout
+        android:id="@+id/refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <include layout="@layout/view_error" />
+</FrameLayout>

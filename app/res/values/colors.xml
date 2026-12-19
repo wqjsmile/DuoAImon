@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light palette: the site's tokens (page #faf9f6, surface #ffffff, accent #176b75). -->
+<resources>
+    <color name="page_bg">#faf9f6</color>
+    <color name="surface">#ffffff</color>
+    <color name="ink">#202a30</color>
+    <color name="ink_muted">#59656b</color>
+    <color name="accent">#176b75</color>
+    <color name="on_accent">#ffffff</color>
+    <color name="splash_icon_bg">#fefdff</color>
+    <color name="splash_page_bg">#fefdff</color>
+    <color name="splash_icon_bg_fixed">#fefdff</color>
+    <color name="splash_page_bg_dark">#000214</color>
+    <color name="splash_icon_bg_dark">#000214</color>
+</resources>

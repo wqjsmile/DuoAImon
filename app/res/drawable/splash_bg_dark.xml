@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark app-theme launch window; used only when the last internal theme was dark. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_page_bg_dark" />
+    <item
+        android:drawable="@drawable/splash_circle_dark"
+        android:gravity="center"
+        android:width="140dp"
+        android:height="140dp" />
+    <item
+        android:drawable="@drawable/splash_logo"
+        android:gravity="center"
+        android:width="140dp"
+        android:height="140dp" />
+</layer-list>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launch window (pre-Android 12): paper background, day/night disc, transparent D. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/page_bg" />
+    <item
+        android:drawable="@drawable/splash_circle"
+        android:gravity="center"
+        android:width="140dp"
+        android:height="140dp" />
+    <item
+        android:drawable="@drawable/splash_logo"
+        android:gravity="center"
+        android:width="140dp"
+        android:height="140dp" />
+</layer-list>

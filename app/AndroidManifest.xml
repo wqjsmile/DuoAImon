@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AIHOT Android shell.
+  The site itself is responsive (phone shell at <=960 CSS px, desktop shell at >=961 px),
+  so the app only adds the platform layer: edge-to-edge insets, theme sync, back handling,
+  pull-to-refresh, downloads, file uploads and external-link routing.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="news.aihot.app">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:resizeableActivity="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIHot.Splash"
+        android:usesCleartextTraffic="false">
+
+        <!-- MIUI/HyperOS reads this legacy flag when deciding whether to letterbox a sideloaded app. -->
+        <meta-data android:name="android.max_aspect" android:value="2.4" />
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|layoutDirection"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:maxAspectRatio="2.4"
+            android:theme="@style/Theme.AIHot.Splash"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Links to the site open in the app (no autoVerify: the system asks once). -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="aihot.news" />
+                <data android:scheme="https" android:host="www.aihot.news" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

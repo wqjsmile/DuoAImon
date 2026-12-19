@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark palette: the site's tokens (page #13191c, surface #1a2226, accent #12ccd8). -->
+<resources>
+    <color name="page_bg">#13191c</color>
+    <color name="surface">#1a2226</color>
+    <color name="ink">#e7eceb</color>
+    <color name="ink_muted">#a7b2b2</color>
+    <color name="accent">#12ccd8</color>
+    <color name="on_accent">#04252a</color>
+    <color name="splash_icon_bg">#000214</color>
+</resources>
